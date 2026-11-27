@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// DE: manda al Animator la velocidad (Blend Tree Idle-Walk-Run), si está en el suelo y la velocidad vertical.
+// DE: manda al Animator la velocidad y la dirección (Blend Trees), si está en el suelo y la velocidad vertical.
 public class PlayerAnimation2D : MonoBehaviour
 {
     [SerializeField] private PlayerController2D controller;
@@ -9,16 +9,22 @@ public class PlayerAnimation2D : MonoBehaviour
     [SerializeField] private SpriteRenderer spriteRenderer;
     [SerializeField] private float damping = 0.08f;
 
+    [Header("DE: la dirección la maneja el Blend Tree")]
+    [Tooltip("Apagado: se usa la forma anterior, volteando el sprite")]
+    [SerializeField] private bool directionInBlendTree = true;
+
     [Header("DE: polvo al saltar y al caer")]
     [SerializeField] private ParticleSystem dustEffect;
 
     private bool wasGrounded = true;
     private float airTime;
+    private float facing = 1f; // 1 derecha, -1 izquierda
 
     private static readonly int SpeedId = Animator.StringToHash("Speed");
     private static readonly int GroundedId = Animator.StringToHash("Grounded");
     private static readonly int VerticalId = Animator.StringToHash("VerticalSpeed");
     private static readonly int HurtId = Animator.StringToHash("Hurt");
+    private static readonly int DirectionId = Animator.StringToHash("Direction");
 
     private void OnEnable()
     {
@@ -64,7 +70,18 @@ public class PlayerAnimation2D : MonoBehaviour
         animator.SetFloat(VerticalId, velocity.y);
         animator.SetBool(HurtId, hurt);
 
-        if (controller.MoveInput > 0.1f) spriteRenderer.flipX = false;
-        else if (controller.MoveInput < -0.1f) spriteRenderer.flipX = true;
+        // Se recuerda hacia dónde miraba para que, al detenerse, el reposo conserve ese lado
+        if (controller.MoveInput > 0.1f) facing = 1f;
+        else if (controller.MoveInput < -0.1f) facing = -1f;
+
+        if (directionInBlendTree)
+        {
+            animator.SetFloat(DirectionId, facing);
+            spriteRenderer.flipX = false; // los clips de la izquierda ya miran hacia ese lado
+        }
+        else
+        {
+            spriteRenderer.flipX = facing < 0f;
+        }
     }
 }
