@@ -37,3 +37,20 @@ El crédito se muestra en la pantalla de cierre del juego.
 | `foto_teporingo.jpg` | ProtoplasmaKid | https://commons.wikimedia.org/wiki/File:Romerolagus_diazi_-_Zoologico_de_Chapultepec,_Ciudad_de_M%C3%A9xico_-_Cropped.jpg | CC BY-SA 4.0 | Solo reducida |
 
 Licencias: https://creativecommons.org/licenses/by-sa/4.0/ y https://creativecommons.org/licenses/by-sa/3.0/
+
+## Panorámicas y animales de los niveles 1 a 5 (27/11/2026)
+
+| Archivo | Autoría | Original | Licencia | Cambios |
+|---|---|---|---|---|
+| `fondo_queretaro_ciudad.png` | Drone Films | https://commons.wikimedia.org/wiki/File:Quer%C3%A9taro_panor%C3%A1mica_acueducto_campanario.jpg | CC BY 3.0 | Oscurecida, tono de atardecer, alargada abajo y bordes transparentes |
+| `fondo_guanajuato_ciudad.png` | KennyOMG | https://commons.wikimedia.org/wiki/File:Guanajuato_pano1.jpg | CC BY-SA 4.0 | Oscurecida, alargada abajo y bordes transparentes |
+| `fondo_oaxaca_ciudad.png` | Gabriel Tobías Ayora Tobilla | https://commons.wikimedia.org/wiki/File:Panorama_cerro_del_Fortin.jpg | Public domain | Recortada, oscurecida, alargada y bordes transparentes |
+| `foto_liebre.jpg` | tereso30 | https://commons.wikimedia.org/wiki/File:Lepus_flavigularis.jpg | CC BY 4.0 | Solo reducida |
+| `fondo_yucatan_ciudad.png` | Adam Jones, Ph.D. | https://commons.wikimedia.org/wiki/File:Panorama_of_El_Castillo_(The_Castle)_-_Chichen_Itza_Archaeological_Site_-_Yucatan_-_Mexico_-_02.jpg | CC BY-SA 3.0 | Oscurecida, alargada abajo con un color de selva y bordes transparentes |
+| `foto_cocodrilo.jpg` | Cvmontuy | https://commons.wikimedia.org/wiki/File:Crocodylus_moreletii,_Aluxes,_Palenque,_2025.jpg | CC BY 4.0 | Solo reducida (tomada en Palenque, Chiapas) |
+| `foto_pavo.jpg` | Rbreidbrown | https://commons.wikimedia.org/wiki/File:An_ocellated_turkey,_(Meleagris_ocellata)_walking_in_a_Yucatan_resort.jpg | CC BY-SA 4.0 | Solo reducida |
+| `foto_mono.jpg` | Amado Demesa from DF, México | https://commons.wikimedia.org/wiki/File:Mono_ara%C3%B1a_centroamericano,_Ateles_geoffroyi_(11916295144).jpg | CC BY-SA 2.0 | Solo reducida |
+
+Las versiones modificadas de fotos CC BY-SA se comparten con la misma licencia. El fondo de arcos de noche (`fondo_arcos.png`) quedó en el proyecto pero ya no se muestra.
+
+El arte de Oaxaca y Yucatán, el cocodrilo y la música de los niveles 4 y 5 son propios (scripts en `Xoot_Memorial_seguimiento/herramientas`, asistidos con Claude Code).

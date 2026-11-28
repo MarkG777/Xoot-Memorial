@@ -30,7 +30,7 @@ public class SwampCroc : MonoBehaviour
 
     private void Awake()
     {
-        home = transform.position;
+        home = transform.localPosition; // local: así puede subir junto con el pantano
         timer = startOffset;
         Rest(0f);
     }
@@ -52,7 +52,7 @@ public class SwampCroc : MonoBehaviour
         {
             float height = Mathf.Sin(jumpTime / jumpSeconds * Mathf.PI) * jumpHeight;
             body.sprite = biteSprite;
-            transform.position = home + Vector3.up * height;
+            transform.localPosition = home + Vector3.up * height;
             if (player != null) body.flipX = player.position.x < transform.position.x;
             if (biteArea != null) biteArea.enabled = height > 0.35f;
         }
@@ -66,16 +66,16 @@ public class SwampCroc : MonoBehaviour
     private void Rest(float shake)
     {
         body.sprite = eyesSprite;
-        transform.position = home + new Vector3(shake, 0f, 0f);
+        transform.localPosition = home + new Vector3(shake, 0f, 0f);
         if (biteArea != null) biteArea.enabled = false;
     }
 
     private void PlayCue()
     {
         if (cueSource == null || cueClip == null || player == null) return;
-        if (Vector2.Distance(player.position, home) > 6.5f) return;
+        if (Vector2.Distance(player.position, transform.position) > 6.5f) return;
 
-        cueSource.panStereo = Mathf.Clamp((home.x - player.position.x) / 4f, -1f, 1f);
+        cueSource.panStereo = Mathf.Clamp((transform.position.x - player.position.x) / 4f, -1f, 1f);
         cueSource.PlayOneShot(cueClip, 0.3f);
     }
 }

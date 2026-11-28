@@ -23,6 +23,7 @@ public class PlayerLives : MonoBehaviour
     public int CurrentLives { get; private set; }
     public int MaxLives => stats.MaxLives;
     public bool IsHurting => hurting;
+    public Vector3 CheckpointPosition => checkpointPosition;
 
     public event Action<int> LivesChanged;
     public event Action LifeLost;

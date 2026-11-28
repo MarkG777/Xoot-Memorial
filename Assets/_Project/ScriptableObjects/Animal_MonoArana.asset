@@ -18,4 +18,4 @@ MonoBehaviour:
     extinci\xF3n. Es un animal silvestre: no se toca ni se molesta. \xA1Cuidado con
     sus brincos y con los mangos que caen!"
   picture: {fileID: 21300000, guid: b5d82839fbf04474e804d4e76c17ec8a, type: 3}
-  photo: {fileID: 0}
+  photo: {fileID: 21300000, guid: a6004c3d3c2fd534780abd5ef2902818, type: 3}
