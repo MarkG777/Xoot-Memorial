@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 009af4bcfbea54c48bdc9c4b814a45a2, type: 3}
+  m_Name: Dato_OAX_Juarez1806
+  m_EditorClassIdentifier: Assembly-CSharp::PlaceFactData
+  place: Oaxaca
+  date: 21 de marzo de 1806
+  text: "En San Pablo Guelatao naci\xF3 Benito Ju\xE1rez, de familia zapoteca. Lleg\xF3
+    a ser presidente de M\xE9xico."
+  source: https://www.britannica.com/biography/Benito-Juarez ; https://www.cndh.org.mx/sites/default/files/documentos/2025-03/FRN_MAR_21-2.pdf

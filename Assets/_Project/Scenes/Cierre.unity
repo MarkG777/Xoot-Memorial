@@ -1051,8 +1051,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Quer\xE9taro, Guanajuato y Puebla vuelven a recordar. Aketzali ya tiene
-    tres recuerdos de su amigo.\nEl viaje sigue hacia Oaxaca y Yucat\xE1n, donde
+  m_text: "Quer\xE9taro, Guanajuato, Puebla y Oaxaca vuelven a recordar. Aketzali
+    ya tiene cuatro recuerdos de su amigo.\nEl viaje sigue hacia Yucat\xE1n, donde
     espera el Ente del Olvido."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}

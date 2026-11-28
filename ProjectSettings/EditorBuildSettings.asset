@@ -23,4 +23,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_Project/Scenes/Cierre.unity
     guid: 4ddf3216bc0de344a8fca9fc607c16bc
+  - enabled: 1
+    path: Assets/_Project/Scenes/Nivel4_Oaxaca.unity
+    guid: 3afdc03693fab534d984fc3502cd37fb
   m_configObjects: {}

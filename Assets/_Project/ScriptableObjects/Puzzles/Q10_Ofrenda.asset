@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9123c9257801efe4bba2726223ec26a3, type: 3}
+  m_Name: Q10_Ofrenda
+  m_EditorClassIdentifier: Assembly-CSharp::PuzzleData
+  type: 2
+  title: La repisa de la ofrenda
+  question: "En la ofrenda las cosas siguen un orden que se repite. \xBFQu\xE9 va
+    en el cuadro con la pregunta?"
+  code: 
+  options:
+  - "Flor de cempas\xFAchil"
+  - Vela
+  - Pan de muerto
+  displayOrder: 
+  correctChoice: 0
+  picture: {fileID: 21300000, guid: fb094acda96fe544b9f7eb73b18092d9, type: 3}
+  optionPictures:
+  - {fileID: 21300000, guid: 5384d264c15ac4c41a29e44e18db719c, type: 3}
+  - {fileID: 21300000, guid: cf425d592a6ca15448282c3a2b42824f, type: 3}
+  - {fileID: 21300000, guid: 17989f83bb039a644b1306263b1b99d0, type: 3}

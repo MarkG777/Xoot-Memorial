@@ -14,19 +14,29 @@ public class Patroller : MonoBehaviour
     [SerializeField] private float pauseTime = 0.7f;
     [SerializeField] private bool startToTheLeft;
 
+    [Header("Brincos mientras camina (0 = no brinca; la liebre de Oaxaca)")]
+    [SerializeField] private float hopHeight;
+    [SerializeField] private float hopSeconds = 0.55f;
+    [SerializeField] private float restBetweenHops = 0.9f;
+
     private float startX;
+    private float startY;
+    private float hopTimer;
     private float direction = 1f;
     private float pauseTimer;
 
     private void Awake()
     {
         startX = transform.position.x;
+        startY = transform.position.y;
         direction = startToTheLeft ? -1f : 1f;
         spriteRenderer.flipX = direction < 0f;
     }
 
     private void Update()
     {
+        if (hopHeight > 0f) Hop();
+
         if (pauseTimer > 0f)
         {
             pauseTimer -= Time.deltaTime;
@@ -51,6 +61,17 @@ public class Patroller : MonoBehaviour
             pauseTimer = pauseTime;
             SetWalking(false);
         }
+    }
+
+    // Sube y baja en arco; entre un brinco y otro se queda en el suelo un momento
+    private void Hop()
+    {
+        hopTimer += Time.deltaTime;
+        float t = Mathf.Repeat(hopTimer, hopSeconds + restBetweenHops);
+        float height = t < hopSeconds ? Mathf.Sin(t / hopSeconds * Mathf.PI) * hopHeight : 0f;
+        Vector3 position = transform.position;
+        position.y = startY + height;
+        transform.position = position;
     }
 
     private void SetWalking(bool walking)

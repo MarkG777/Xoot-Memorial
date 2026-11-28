@@ -23,6 +23,9 @@ public static partial class XootBuilder
         Fact("Dato_PUE_Batalla1862", "Puebla", "5 de mayo de 1862",
             "En la Batalla de Puebla, el ejército mexicano al mando de Ignacio Zaragoza venció a las tropas francesas.",
             "https://www.britannica.com/event/Battle-of-Puebla");
+        Fact("Dato_OAX_Juarez1806", "Oaxaca", "21 de marzo de 1806",
+            "En San Pablo Guelatao nació Benito Juárez, de familia zapoteca. Llegó a ser presidente de México.",
+            "https://www.britannica.com/biography/Benito-Juarez ; https://www.cndh.org.mx/sites/default/files/documentos/2025-03/FRN_MAR_21-2.pdf");
 
         AssetDatabase.SaveAssets();
     }
@@ -48,7 +51,8 @@ public static partial class XootBuilder
         // Se usa el nombre de los datos del nivel porque una escena recién construida todavía no tiene nombre
         string level = progress.Data.name;
         string file = level.Contains("Queretaro") ? "Dato_QRO_Septiembre1810"
-            : level.Contains("Guanajuato") ? "Dato_GTO_Alhondiga1810" : "Dato_PUE_Batalla1862";
+            : level.Contains("Guanajuato") ? "Dato_GTO_Alhondiga1810"
+            : level.Contains("Oaxaca") ? "Dato_OAX_Juarez1806" : "Dato_PUE_Batalla1862";
 
         foreach (var chest in Object.FindObjectsByType<KeyChest>())
         {
@@ -84,7 +88,7 @@ public static partial class XootBuilder
 
         // Cada nivel con un poco más que el anterior
         string level = progress.Data.name;
-        float density = level.Contains("Queretaro") ? 0.62f : level.Contains("Guanajuato") ? 0.72f : 0.8f;
+        float density = level.Contains("Queretaro") ? 0.62f : level.Contains("Guanajuato") ? 0.72f : level.Contains("Oaxaca") ? 0.85f : 0.8f;
         Set(progress.Data, "fogDensity", density);
         EditorUtility.SetDirty(progress.Data);
         AssetDatabase.SaveAssets();
