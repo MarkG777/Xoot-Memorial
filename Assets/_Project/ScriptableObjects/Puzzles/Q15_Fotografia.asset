@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9123c9257801efe4bba2726223ec26a3, type: 3}
+  m_Name: Q15_Fotografia
+  m_EditorClassIdentifier: Assembly-CSharp::PuzzleData
+  type: 1
+  title: "Las piezas de la fotograf\xEDa"
+  question: "Arma la historia de la fotograf\xEDa: ponla en orden."
+  code: 
+  options:
+  - Dos amigos se toman una foto
+  - El olvido borra un rostro
+  - Alguien vuelve a buscarlo
+  displayOrder: 020000000100000000000000
+  correctChoice: 0
+  picture: {fileID: 0}
+  optionPictures: []

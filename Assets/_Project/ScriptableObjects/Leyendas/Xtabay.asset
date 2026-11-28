@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b93318cc7a7e9a142ab6794e0a2fd376, type: 3}
+  m_Name: Xtabay
+  m_EditorClassIdentifier: Assembly-CSharp::LegendData
+  legendName: La Xtabay
+  regionName: "Yucat\xE1n"
+  letterText: "\xABPara quien quiera recordar:\n\nEn Yucat\xE1n se cuenta que junto
+    a una ceiba aparece una mujer de cabello muy largo que se peina. Quien la sigue
+    sin pensar se pierde en el monte.\n\nEl olvido solo dej\xF3 el miedo. Escucha
+    su historia completa.\xBB"
+  menuText: "La Xtabay es una de las leyendas m\xE1s conocidas de Yucat\xE1n: una
+    mujer hermosa de cabello largo que aparece pein\xE1ndose al pie de una ceiba,
+    \xE1rbol sagrado para los mayas.\n\nSe cuenta para advertir a quien anda de noche
+    por el monte. Hay varias versiones sobre qui\xE9n fue y de d\xF3nde viene."
+  picture: {fileID: 21300000, guid: c15077c5190593e4e8288672c5f40aa9, type: 3}

@@ -26,4 +26,10 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_Project/Scenes/Nivel4_Oaxaca.unity
     guid: 3afdc03693fab534d984fc3502cd37fb
+  - enabled: 1
+    path: Assets/_Project/Scenes/Nivel5_Yucatan.unity
+    guid: 31ebdbb192eee4c44b24b199d0a736d7
+  - enabled: 1
+    path: Assets/_Project/Scenes/EncuentroFinal.unity
+    guid: ba996f45ddcff2649bc48806bb6a3263
   m_configObjects: {}

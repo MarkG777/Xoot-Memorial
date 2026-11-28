@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18e28a156e9727b4290eaed43600d848, type: 3}
+  m_Name: Nivel5_Yucatan
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelName: Nivel 5
+  regionName: "Yucat\xE1n"
+  introText: "\xABMi amigo quer\xEDa conocer las pir\xE1mides. Aqu\xED tiene que
+    estar la \xFAltima pista.\xBB\n\nCuidado con el pantano: el cocodrilo asoma los
+    ojos, mueve el agua y salta. Espera a que baje."
+  requiredKeys: 3
+  legend: {fileID: 11400000, guid: f59e2a23adc22684ea70252f4256e21d, type: 2}
+  fogDensity: 0.88
+  memoryFragmentText: "Entre ra\xEDces y piedras blancas, dos personas miran una
+    pir\xE1mide..."
+  memoryText: "Es el \xFAltimo recuerdo: tu amigo te pide que guardes la fotograf\xEDa.
+    \xABSi un d\xEDa alguien nos olvida, t\xFA cu\xE9ntalo\xBB. Su rostro casi est\xE1
+    completo.\n\nSolo falta quien se llev\xF3 lo dem\xE1s."
+  completedText: 'La Xtabay descansa y ya tienes cinco recuerdos.
+
+
+    Algo hecho
+    de niebla te espera al final del camino.'
+  nextSceneName: EncuentroFinal

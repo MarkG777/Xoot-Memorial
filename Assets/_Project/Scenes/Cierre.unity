@@ -376,7 +376,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Continuar\xE1..."
+  m_text: Fin
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1051,9 +1051,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Quer\xE9taro, Guanajuato, Puebla y Oaxaca vuelven a recordar. Aketzali
-    ya tiene cuatro recuerdos de su amigo.\nEl viaje sigue hacia Yucat\xE1n, donde
-    espera el Ente del Olvido."
+  m_text: "Quer\xE9taro, Guanajuato, Puebla, Oaxaca y Yucat\xE1n vuelven a tener
+    quien los cuente.\nGracias por recorrer M\xE9xico con Aketzali."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}

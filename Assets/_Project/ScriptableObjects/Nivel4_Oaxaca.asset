@@ -26,4 +26,4 @@ MonoBehaviour:
     estos recuerdos?\xBB"
   completedText: "El Nahual vuelve a ser \xE9l mismo y ya recuperaste cuatro recuerdos
     de tu amigo.\n\nContinuar\xE1: el viaje sigue hacia Yucat\xE1n."
-  nextSceneName: Cierre
+  nextSceneName: Nivel5_Yucatan
