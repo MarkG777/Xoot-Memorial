@@ -72,7 +72,7 @@ public class PlayerLives : MonoBehaviour
         // Si estaba parpadeando, se corta el parpadeo anterior
         if (invulnerable)
         {
-            StopCoroutine(hurtRoutine);
+            if (hurtRoutine != null) StopCoroutine(hurtRoutine);
             spriteRenderer.enabled = true;
             invulnerable = false;
         }
