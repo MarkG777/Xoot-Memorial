@@ -26,9 +26,11 @@ public class SkyCover : MonoBehaviour
         Vector2 size = sky.sprite.bounds.size;
 
         // Solo crece: en 16:9 se queda como estaba
-        float grow = Mathf.Max(1f,
-            viewWidth * extraMargin / (size.x * baseScale.x),
-            viewHeight * extraMargin / (size.y * baseScale.y));
+        float widthGrow = viewWidth * extraMargin / (size.x * baseScale.x);
+        float heightGrow = viewHeight * extraMargin / (size.y * baseScale.y);
+
+        // Mathf.Max de dos en dos: con tres valores crea un arreglo nuevo en cada cuadro (lo mostró el Profiler)
+        float grow = Mathf.Max(1f, Mathf.Max(widthGrow, heightGrow));
 
         transform.localScale = new Vector3(baseScale.x * grow, baseScale.y * grow, baseScale.z);
     }
