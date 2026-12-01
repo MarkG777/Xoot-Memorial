@@ -16,15 +16,36 @@ public class RisingSwamp : MonoBehaviour
     [Tooltip("Altura mínima del último punto seguro: así nunca se reaparece bajo el agua")]
     [SerializeField] private float minSafeHeight = 5f;
 
+    [Tooltip("Cuánto debe haber subido el agua para que aparezcan sus cocodrilos (ya dentro del mapa)")]
+    [SerializeField] private float crocsAppearAt = 4.5f;
+
     private PlayerLives lives;
+    private Renderer[] waterRenderers;
+    private SwampCroc[] crocs;
     private Vector3 start;
     private bool rising;
+    private bool crocsOut;
     private float risen;
 
     private void Awake()
     {
         start = transform.position;
         if (player != null) lives = player.GetComponent<PlayerLives>();
+
+        // Antes de subir, nada de este pantano se ve: está debajo del mapa
+        crocs = GetComponentsInChildren<SwampCroc>(true);
+        foreach (var croc in crocs) croc.gameObject.SetActive(false);
+
+        var visible = new System.Collections.Generic.List<Renderer>();
+        foreach (var item in GetComponentsInChildren<Renderer>(true))
+            if (item.GetComponentInParent<SwampCroc>(true) == null) visible.Add(item);
+        waterRenderers = visible.ToArray();
+        ShowWater(false);
+    }
+
+    private void ShowWater(bool show)
+    {
+        foreach (var item in waterRenderers) item.enabled = show;
     }
 
     private void Update()
@@ -34,6 +55,7 @@ public class RisingSwamp : MonoBehaviour
         if (!rising && player.position.y >= triggerHeight && (lives == null || lives.CheckpointPosition.y >= minSafeHeight))
         {
             rising = true;
+            ShowWater(true);
             if (hud != null) hud.ShowNotice(notice, 3f);
         }
 
@@ -41,5 +63,11 @@ public class RisingSwamp : MonoBehaviour
 
         risen = Mathf.Min(riseDistance, risen + riseSpeed * Time.deltaTime);
         transform.position = start + Vector3.up * risen;
+
+        if (!crocsOut && risen >= Mathf.Min(crocsAppearAt, riseDistance))
+        {
+            crocsOut = true;
+            foreach (var croc in crocs) croc.gameObject.SetActive(true);
+        }
     }
 }

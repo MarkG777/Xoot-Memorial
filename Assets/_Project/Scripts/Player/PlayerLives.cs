@@ -14,9 +14,13 @@ public class PlayerLives : MonoBehaviour
     [SerializeField] private GameEvent respawnedEvent;
     [SerializeField] private ParticleSystem hurtEffect;
 
+    [Tooltip("Respaldo contra caídas sin fin: por debajo de esta altura siempre se pierde una vida")]
+    [SerializeField] private float fallLimit = -8f;
+
     private PlayerController2D controller;
     private Rigidbody2D body;
     private Vector3 checkpointPosition;
+    private Coroutine hurtRoutine;
     private bool invulnerable;
     private bool hurting;
 
@@ -43,11 +47,35 @@ public class PlayerLives : MonoBehaviour
         checkpointPosition = position;
     }
 
-    // Lo llaman los peligros (pinchos, vacío, murciélagos)
+    private void Update()
+    {
+        if (transform.position.y < fallLimit) FallOut();
+    }
+
+    // Lo llaman los peligros (pinchos, murciélagos, animales)
     public void LoseLife()
     {
-        if (invulnerable || hurting || CurrentLives <= 0) return;
+        if (!invulnerable) TakeLife();
+    }
+
+    // Agua o vacío: la caída cuenta al instante, aunque Aketzali esté parpadeando
+    public void FallOut()
+    {
+        TakeLife();
+    }
+
+    private void TakeLife()
+    {
+        if (hurting || CurrentLives <= 0) return;
         if (levelManager != null && !levelManager.IsPlaying) return;
+
+        // Si estaba parpadeando, se corta el parpadeo anterior
+        if (invulnerable)
+        {
+            StopCoroutine(hurtRoutine);
+            spriteRenderer.enabled = true;
+            invulnerable = false;
+        }
 
         CurrentLives--;
         hurting = true;
@@ -56,7 +84,7 @@ public class PlayerLives : MonoBehaviour
         LifeLost?.Invoke();
         if (lifeLostEvent != null) lifeLostEvent.Raise();
 
-        StartCoroutine(HurtRoutine());
+        hurtRoutine = StartCoroutine(HurtRoutine());
     }
 
     private IEnumerator HurtRoutine()

@@ -220,7 +220,7 @@ public static partial class XootBuilder
             box.isTrigger = true;
             box.size = new Vector2(right - left - 0.2f, height - 0.35f);
             box.offset = new Vector2(0f, -0.35f - (height - 0.35f) / 2f);
-            water.AddComponent<Hazard>();
+            Set(water.AddComponent<Hazard>(), "instantFall", true);
         }
 
         return water;

@@ -4,6 +4,9 @@ using UnityEngine;
 [RequireComponent(typeof(Collider2D))]
 public class Hazard : MonoBehaviour
 {
+    [Tooltip("Agua o vacío: caer aquí cuenta al instante, aunque Aketzali esté parpadeando")]
+    [SerializeField] private bool instantFall;
+
     private void OnTriggerEnter2D(Collider2D other)
     {
         Hit(other);
@@ -20,9 +23,12 @@ public class Hazard : MonoBehaviour
         Hit(collision.collider);
     }
 
-    private static void Hit(Collider2D other)
+    private void Hit(Collider2D other)
     {
         var lives = other.GetComponentInParent<PlayerLives>();
-        if (lives != null) lives.LoseLife();
+        if (lives == null) return;
+
+        if (instantFall) lives.FallOut();
+        else lives.LoseLife();
     }
 }
