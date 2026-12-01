@@ -20273,7 +20273,7 @@ PrefabInstance:
     - target: {fileID: 7332132787634555172, guid: 79ba85ca8258ef24b981d72ca7a26545, type: 3}
       propertyPath: clueText
       value: "En el cofre hay un boleto viejo de Chich\xE9n Itz\xE1. Alguien anot\xF3:
-        \xABDesde 1988 es de toda la humanidad. Alg\xFAn d\xEDa vamos juntos\xBB."
+        \xABDesde 1988 es de toda la humanidad. \xA1Por fin vinimos juntos!\xBB"
       objectReference: {fileID: 0}
     - target: {fileID: 7332132787634555172, guid: 79ba85ca8258ef24b981d72ca7a26545, type: 3}
       propertyPath: progress

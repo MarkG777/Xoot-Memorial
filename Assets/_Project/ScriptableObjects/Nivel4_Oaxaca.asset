@@ -18,6 +18,8 @@ MonoBehaviour:
     vive la liebre de Tehuantepec: brinca de repente, no la pises. Las plumas del
     Nahual brillan en el suelo antes de caer."
   requiredKeys: 3
+  travelPhoto: {fileID: 21300000, guid: 90ca712aedd66e144acbbb9a1e63a6ca, type: 3}
+  travelText: "\xABAqu\xED pusimos juntos una ofrenda con flores.\xBB"
   legend: {fileID: 11400000, guid: 10664bb4bed90ea4e81709b7f798d5b6, type: 2}
   fogDensity: 0.85
   memoryFragmentText: "Entre velas y flores naranjas, alguien acomoda una fotograf\xEDa..."

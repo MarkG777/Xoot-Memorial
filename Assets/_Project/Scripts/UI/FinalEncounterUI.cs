@@ -19,6 +19,12 @@ public class FinalEncounterUI : MonoBehaviour
     [SerializeField] private CanvasGroup entity;
     [SerializeField] private string endScene = "Cierre";
 
+    [Header("Solo en el final verdadero: el álbum a color y la carta del amigo")]
+    [SerializeField] private GameObject epilogue;
+    [SerializeField] private Image epiloguePicture;
+    [SerializeField] private Button epilogueButton;
+    [SerializeField] private Sprite[] epiloguePages;
+
     private static readonly string[] Pages =
     {
         "Entre la niebla hay una figura sin rostro. Es el Ente del Olvido.\n\nHa borrado nombres, fechas y fotografías por todo el camino.",
@@ -28,6 +34,8 @@ public class FinalEncounterUI : MonoBehaviour
     private int page;
     private int step;
     private bool solved;
+    private bool trueEnding;
+    private int epilogueIndex;
 
     private void Start()
     {
@@ -38,6 +46,8 @@ public class FinalEncounterUI : MonoBehaviour
         }
 
         continueButton.onClick.AddListener(Next);
+        if (epilogueButton != null) epilogueButton.onClick.AddListener(Next);
+        if (epilogue != null) epilogue.SetActive(false);
         placesGroup.SetActive(false);
         ShowPage();
     }
@@ -54,6 +64,13 @@ public class FinalEncounterUI : MonoBehaviour
     {
         if (solved)
         {
+            if (trueEnding && epilogue != null && epiloguePages != null && epilogueIndex < epiloguePages.Length)
+            {
+                epilogue.SetActive(true);
+                epiloguePicture.sprite = epiloguePages[epilogueIndex++];
+                return;
+            }
+
             SceneManager.LoadScene(endScene);
             return;
         }
@@ -101,7 +118,8 @@ public class FinalEncounterUI : MonoBehaviour
         foreach (string scene in levelScenes)
             if (LevelSaves.IsCompleted(scene)) restored++;
 
-        if (restored >= levelScenes.Length)
+        trueEnding = restored >= levelScenes.Length;
+        if (trueEnding)
         {
             titleText.text = "Final verdadero";
             bodyText.text = "Al escuchar la historia completa, la niebla se abre. El Ente recuerda y suelta lo que se había llevado.\n\nEn la fotografía el rostro de tu amigo vuelve a verse con claridad.\n\n«Ya te recuerdo.»";

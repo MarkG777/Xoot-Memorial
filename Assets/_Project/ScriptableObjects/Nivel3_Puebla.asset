@@ -14,9 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
   levelName: Nivel 3
   regionName: Puebla
-  introText: "\xABDesde las azoteas se ven los dos volcanes. Mi amigo quer\xEDa dibujarlos.\xBB\n\nAqu\xED
+  introText: "\xABDesde estas azoteas miramos juntos los dos volcanes.\xBB\n\nAqu\xED
     viven los teporingos: no los pises. Las rocas brillan en el suelo antes de caer."
   requiredKeys: 3
+  travelPhoto: {fileID: 21300000, guid: e6324bd2d22c8984a9de58c64e10ca82, type: 3}
+  travelText: "\xABAqu\xED mi amigo dibuj\xF3 los dos volcanes.\xBB"
   legend: {fileID: 11400000, guid: 534985e9b1375044da4d00f09943d2ac, type: 2}
   fogDensity: 0.8
   memoryFragmentText: "En una azotea, entre c\xFApulas de azulejo, alguien dibuja

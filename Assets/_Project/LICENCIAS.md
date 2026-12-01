@@ -62,3 +62,7 @@ El arte de Oaxaca y Yucatán, el cocodrilo y la música de los niveles 4 y 5 son
 | `foto_puma.jpg` | Juan Pablo Esparza | https://commons.wikimedia.org/wiki/File:Puma_en_Bosque_de_Niebla,_Sierra_de_Manantlan.jpg | CC BY-SA 4.0 | Recortada y reducida |
 
 La foto se tomó en la Sierra de Manantlán, Jalisco. La versión modificada se comparte con la misma licencia.
+
+## Imágenes del viaje (01/12/2026)
+
+Las imágenes de `Art/Viaje` combinan las fotografías panorámicas de las ciudades listadas en este archivo (con tono sepia o color realzado y recorte) y las figuras de la viñeta 16 del storyboard del equipo, sin cambios. Las partes derivadas de fotos CC BY-SA se comparten con la misma licencia; los autores aparecen en la pantalla de cierre.

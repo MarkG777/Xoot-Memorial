@@ -17,6 +17,8 @@ MonoBehaviour:
   introText: "\xABLos callejones suben y suben... y alguien llora a lo lejos.\xBB\n\nCuidado
     con los alacranes. Cuando oigas el llanto, f\xEDjate de qu\xE9 lado viene."
   requiredKeys: 3
+  travelPhoto: {fileID: 21300000, guid: d332b859255b75d41b0f2b382b5e8d23, type: 3}
+  travelText: "\xABAqu\xED nos perdimos juntos en los callejones.\xBB"
   legend: {fileID: 11400000, guid: fbc3af64e0c668c4aa5e91ea8a61f367, type: 2}
   fogDensity: 0.72
   memoryFragmentText: "Un callej\xF3n lleno de risas... Tu amigo te ense\xF1a una

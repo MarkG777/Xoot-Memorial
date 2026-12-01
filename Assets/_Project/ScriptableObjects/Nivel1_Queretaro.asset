@@ -14,10 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
   levelName: Nivel 1
   regionName: "Quer\xE9taro"
-  introText: "\xABEsta estaci\xF3n... no deber\xEDa recordarla as\xED.\xBB\n\nSube
-    hasta la puerta. En 3 cofres hay llaves y pistas sobre tu amigo.\n\nA/D o flechas:
-    moverte \xB7 Shift: correr \xB7 Espacio: saltar \xB7 E: abrir"
+  introText: "\xABEsta estaci\xF3n... aqu\xED empezamos el viaje, pero no la recuerdo
+    as\xED.\xBB\n\nSube hasta la puerta. En 3 cofres hay llaves y pistas sobre tu
+    amigo.\n\nA/D o flechas: moverte \xB7 Shift: correr \xB7 Espacio: saltar \xB7
+    E: abrir"
   requiredKeys: 3
+  travelPhoto: {fileID: 21300000, guid: a4ca0bae0f5fd384588ffdaf0bbbdc99, type: 3}
+  travelText: "\xABAqu\xED empez\xF3 todo: el primer lugar que visitamos juntos.\xBB"
   legend: {fileID: 11400000, guid: 248a51d6c1eba26469caaa3b50348bf5, type: 2}
   fogDensity: 0.62
   memoryFragmentText: "Un and\xE9n con papel picado... Alguien te sonr\xEDe, pero

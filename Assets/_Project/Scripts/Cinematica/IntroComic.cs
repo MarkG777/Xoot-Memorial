@@ -1,4 +1,5 @@
 using System.Collections;
+using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
@@ -17,6 +18,8 @@ public class IntroComic : MonoBehaviour
         public float zoomEnd = 1.06f;
         public AudioClip sound;
         [Range(0f, 1f)] public float soundVolume = 1f;
+        [Tooltip("Página para leer: no avanza sola y se muestra aunque se salte la secuencia")]
+        public bool waitForPlayer;
     }
 
     [SerializeField] private Image panelImage;
@@ -30,22 +33,36 @@ public class IntroComic : MonoBehaviour
     [SerializeField] private AudioSource musicSource;
     [SerializeField] private float musicFadeTime = 2f;
 
+    [Header("Páginas para leer")]
+    [SerializeField] private TMP_Text hintLabel;
+    [SerializeField] private string readHint = "Enter o clic para continuar";
+    [Tooltip("Tiempo antes de aceptar la tecla, para no pasar dos páginas de un golpe")]
+    [SerializeField, Min(0f)] private float readDelay = 0.7f;
+
     private bool skipRequested;
+    private bool reading;
+    private bool pageDone;
+    private string skipHint;
 
     private void Start()
     {
+        if (hintLabel != null) skipHint = hintLabel.text;
         StartCoroutine(PlaySequence());
     }
 
     private void Update()
     {
         Keyboard keyboard = Keyboard.current;
-        if (keyboard == null)
-        {
-            return;
-        }
+        bool pressed = keyboard != null
+            && (keyboard.enterKey.wasPressedThisFrame || keyboard.spaceKey.wasPressedThisFrame || keyboard.escapeKey.wasPressedThisFrame);
 
-        if (keyboard.enterKey.wasPressedThisFrame || keyboard.spaceKey.wasPressedThisFrame || keyboard.escapeKey.wasPressedThisFrame)
+        if (reading)
+        {
+            Mouse mouse = Mouse.current;
+            bool clicked = mouse != null && mouse.leftButton.wasPressedThisFrame;
+            if (pressed || clicked || (keyboard != null && keyboard.eKey.wasPressedThisFrame)) pageDone = true;
+        }
+        else if (pressed)
         {
             skipRequested = true;
         }
@@ -55,9 +72,10 @@ public class IntroComic : MonoBehaviour
     {
         foreach (Panel panel in panels)
         {
-            if (skipRequested)
+            // Al saltar se omiten las viñetas animadas, pero no las páginas que dan el contexto
+            if (skipRequested && !panel.waitForPlayer)
             {
-                break;
+                continue;
             }
 
             panelImage.sprite = panel.image;
@@ -71,6 +89,12 @@ public class IntroComic : MonoBehaviour
                 {
                     audioSource.PlayOneShot(panel.sound, panel.soundVolume);
                 }
+            }
+
+            if (panel.waitForPlayer)
+            {
+                yield return ReadPage(panel);
+                continue;
             }
 
             bool isLast = panel == panels[panels.Length - 1];
@@ -98,5 +122,36 @@ public class IntroComic : MonoBehaviour
         }
 
         SceneManager.LoadScene(nextScene);
+    }
+
+    // Una página quieta que se queda hasta que el jugador decide continuar
+    private IEnumerator ReadPage(Panel panel)
+    {
+        reading = true;
+        pageDone = false;
+        panelImage.rectTransform.localScale = Vector3.one;
+        if (hintLabel != null) hintLabel.text = readHint;
+
+        float time = 0f;
+        while (time < readDelay || !pageDone)
+        {
+            time += Time.deltaTime;
+            panelGroup.alpha = Mathf.Clamp01(time / fadeTime);
+            if (time < readDelay) pageDone = false;
+            yield return null;
+        }
+
+        bool isLast = panel == panels[panels.Length - 1];
+        float musicStartVolume = musicSource != null ? musicSource.volume : 0f;
+        for (float t = 0f; t < fadeTime; t += Time.deltaTime)
+        {
+            panelGroup.alpha = 1f - t / fadeTime;
+            if (isLast && musicSource != null) musicSource.volume = musicStartVolume * (1f - t / fadeTime);
+            yield return null;
+        }
+
+        panelGroup.alpha = 0f;
+        reading = false;
+        if (hintLabel != null) hintLabel.text = skipHint;
     }
 }

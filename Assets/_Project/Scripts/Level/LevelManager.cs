@@ -56,6 +56,13 @@ public class LevelManager : MonoBehaviour
         Time.timeScale = 1f;
 
         LevelData data = progress.Data;
+
+        // Primero la foto de cuando estuvieron aquí juntos: así se entiende por qué vuelve
+        if (data != null && data.TravelPhoto != null)
+        {
+            hud.ShowMemory("Nuestro viaje · " + data.RegionName, data.TravelText, data.TravelPhoto);
+        }
+
         if (data != null && !string.IsNullOrEmpty(data.IntroText))
         {
             hud.ShowMessage(data.LevelName + ": " + data.RegionName, data.IntroText);

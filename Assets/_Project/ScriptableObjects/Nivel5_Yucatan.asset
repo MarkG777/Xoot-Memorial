@@ -14,10 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
   levelName: Nivel 5
   regionName: "Yucat\xE1n"
-  introText: "\xABMi amigo quer\xEDa conocer las pir\xE1mides. Aqu\xED tiene que
-    estar la \xFAltima pista.\xBB\n\nCuidado con el pantano: el cocodrilo asoma los
-    ojos, mueve el agua y salta. Espera a que baje."
+  introText: "\xABVinimos juntos a conocer las pir\xE1mides. Aqu\xED tiene que estar
+    la \xFAltima pista.\xBB\n\nCuidado con el pantano: el cocodrilo asoma los ojos,
+    mueve el agua y salta. Espera a que baje."
   requiredKeys: 3
+  travelPhoto: {fileID: 21300000, guid: 640f3d1536ff4944da3d9a426a78fe1a, type: 3}
+  travelText: "\xABAqu\xED nos tomamos nuestra \xFAltima foto.\xBB"
   legend: {fileID: 11400000, guid: f59e2a23adc22684ea70252f4256e21d, type: 2}
   fogDensity: 0.88
   memoryFragmentText: "Entre ra\xEDces y piedras blancas, dos personas miran una

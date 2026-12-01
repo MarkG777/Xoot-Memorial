@@ -9,6 +9,10 @@ public class LevelData : ScriptableObject
     [SerializeField, TextArea(2, 5)] private string introText = "";
     [SerializeField, Min(1)] private int requiredKeys = 3;
 
+    [Header("Foto del viaje: el recuerdo de cuando estuvieron aquí juntos")]
+    [SerializeField] private Sprite travelPhoto;
+    [SerializeField, TextArea(2, 3)] private string travelText = "";
+
     [Header("Leyenda del nivel (carta que se lee al empezar)")]
     [SerializeField] private LegendData legend;
 
@@ -26,6 +30,8 @@ public class LevelData : ScriptableObject
     public string LevelName => levelName;
     public string RegionName => regionName;
     public string IntroText => introText;
+    public Sprite TravelPhoto => travelPhoto;
+    public string TravelText => travelText;
     public LegendData Legend => legend;
     public int RequiredKeys => requiredKeys;
     public float FogDensity => fogDensity;
