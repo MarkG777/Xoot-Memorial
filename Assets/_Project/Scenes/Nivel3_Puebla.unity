@@ -3163,6 +3163,8 @@ MonoBehaviour:
   pickClip: {fileID: 8300000, guid: 7a3a2d714e1afeb4483fbcfbbca8ba41, type: 3}
   points: 50
   allBonus: 200
+  itemName: Azulejo de talavera
+  groupName: azulejos
 --- !u!58 &386321989
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -4105,6 +4107,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 74c2b5cb25849a34d92f9fea729938e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Hazard
+  instantFall: 0
 --- !u!61 &471368274
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -7391,6 +7394,7 @@ Transform:
   - {fileID: 212921199}
   - {fileID: 1746783244}
   - {fileID: 702777814}
+  - {fileID: 1684069892}
   m_Father: {fileID: 1902750762}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &827925026
@@ -8401,6 +8405,8 @@ MonoBehaviour:
   pickClip: {fileID: 8300000, guid: 7a3a2d714e1afeb4483fbcfbbca8ba41, type: 3}
   points: 50
   allBonus: 200
+  itemName: Azulejo de talavera
+  groupName: azulejos
 --- !u!58 &961937189
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -9219,6 +9225,8 @@ MonoBehaviour:
   pickClip: {fileID: 8300000, guid: 7a3a2d714e1afeb4483fbcfbbca8ba41, type: 3}
   points: 50
   allBonus: 200
+  itemName: Azulejo de talavera
+  groupName: azulejos
 --- !u!58 &1035446588
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -10361,6 +10369,8 @@ MonoBehaviour:
   pickClip: {fileID: 8300000, guid: 7a3a2d714e1afeb4483fbcfbbca8ba41, type: 3}
   points: 50
   allBonus: 200
+  itemName: Azulejo de talavera
+  groupName: azulejos
 --- !u!58 &1178827487
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -15198,6 +15208,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 74c2b5cb25849a34d92f9fea729938e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Hazard
+  instantFall: 0
 --- !u!61 &1655081387
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -15654,6 +15665,103 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1682928983}
   m_CullTransparentMesh: 1
+--- !u!1001 &1684069891
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 818393146}
+    m_Modifications:
+    - target: {fileID: 835356087767393001, guid: c4832cb915014dc48b5fd6c240d3feb2, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 2050359191}
+    - target: {fileID: 835356087767393001, guid: c4832cb915014dc48b5fd6c240d3feb2, type: 3}
+      propertyPath: cueClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 615b46ef4816b8f4d8d5e50521bee524, type: 3}
+    - target: {fileID: 835356087767393001, guid: c4832cb915014dc48b5fd6c240d3feb2, type: 3}
+      propertyPath: cueSource
+      value: 
+      objectReference: {fileID: 1925124936}
+    - target: {fileID: 835356087767393001, guid: c4832cb915014dc48b5fd6c240d3feb2, type: 3}
+      propertyPath: leftDistance
+      value: 1.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 835356087767393001, guid: c4832cb915014dc48b5fd6c240d3feb2, type: 3}
+      propertyPath: levelManager
+      value: 
+      objectReference: {fileID: 1021401332}
+    - target: {fileID: 835356087767393001, guid: c4832cb915014dc48b5fd6c240d3feb2, type: 3}
+      propertyPath: rightDistance
+      value: 2.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3593702429673825027, guid: c4832cb915014dc48b5fd6c240d3feb2, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 29
+      objectReference: {fileID: 0}
+    - target: {fileID: 3593702429673825027, guid: c4832cb915014dc48b5fd6c240d3feb2, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3593702429673825027, guid: c4832cb915014dc48b5fd6c240d3feb2, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3593702429673825027, guid: c4832cb915014dc48b5fd6c240d3feb2, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3593702429673825027, guid: c4832cb915014dc48b5fd6c240d3feb2, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3593702429673825027, guid: c4832cb915014dc48b5fd6c240d3feb2, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3593702429673825027, guid: c4832cb915014dc48b5fd6c240d3feb2, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3593702429673825027, guid: c4832cb915014dc48b5fd6c240d3feb2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3593702429673825027, guid: c4832cb915014dc48b5fd6c240d3feb2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3593702429673825027, guid: c4832cb915014dc48b5fd6c240d3feb2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6128246691461945189, guid: c4832cb915014dc48b5fd6c240d3feb2, type: 3}
+      propertyPath: guide
+      value: 
+      objectReference: {fileID: 1410971506}
+    - target: {fileID: 6128246691461945189, guid: c4832cb915014dc48b5fd6c240d3feb2, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 2050359191}
+    - target: {fileID: 6598460412242766517, guid: c4832cb915014dc48b5fd6c240d3feb2, type: 3}
+      propertyPath: m_Name
+      value: Puma
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 880840673472646484, guid: c4832cb915014dc48b5fd6c240d3feb2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+  m_SourcePrefab: {fileID: 100100000, guid: c4832cb915014dc48b5fd6c240d3feb2, type: 3}
+--- !u!4 &1684069892 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3593702429673825027, guid: c4832cb915014dc48b5fd6c240d3feb2, type: 3}
+  m_PrefabInstance: {fileID: 1684069891}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1689176686
 GameObject:
   m_ObjectHideFlags: 0
@@ -17959,6 +18067,135 @@ Transform:
   - {fileID: 818393146}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1925124935
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1925124937}
+  - component: {fileID: 1925124936}
+  m_Layer: 0
+  m_Name: AvisosSonoros
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!82 &1925124936
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1925124935}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!4 &1925124937
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1925124935}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1929741938
 GameObject:
   m_ObjectHideFlags: 0
@@ -18355,6 +18592,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 74c2b5cb25849a34d92f9fea729938e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Hazard
+  instantFall: 0
 --- !u!61 &1960124937
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -18452,6 +18690,8 @@ MonoBehaviour:
   pickClip: {fileID: 8300000, guid: 7a3a2d714e1afeb4483fbcfbbca8ba41, type: 3}
   points: 50
   allBonus: 200
+  itemName: Azulejo de talavera
+  groupName: azulejos
 --- !u!58 &1964384828
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -19401,6 +19641,8 @@ MonoBehaviour:
   pickClip: {fileID: 8300000, guid: 7a3a2d714e1afeb4483fbcfbbca8ba41, type: 3}
   points: 50
   allBonus: 200
+  itemName: Azulejo de talavera
+  groupName: azulejos
 --- !u!58 &2030507808
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -20852,3 +21094,4 @@ SceneRoots:
   - {fileID: 1641022018}
   - {fileID: 913415584}
   - {fileID: 827925028}
+  - {fileID: 1925124937}
