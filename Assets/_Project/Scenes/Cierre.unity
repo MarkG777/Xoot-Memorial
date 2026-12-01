@@ -1666,14 +1666,15 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Fotos reales de Wikimedia Commons (fondos recortados u oscurecidos)\nQuer\xE9taro:
-    Drone Films (CC BY 3.0) \xB7 Guanajuato: KennyOMG (CC BY-SA 4.0) \xB7 Volcanes:
-    Luisalvaz (CC BY-SA 4.0)\nOaxaca: Gabriel Tob\xEDas Ayora Tobilla (dominio p\xFAblico)
-    \xB7 Chich\xE9n Itz\xE1: Adam Jones, Ph.D. (CC BY-SA 3.0)\nV\xEDbora: Juan Cruzado
-    Cort\xE9s (CC BY-SA 4.0) \xB7 Alacr\xE1n: Tomas Castelazo (CC BY-SA 3.0) \xB7
-    Teporingo: ProtoplasmaKid (CC BY-SA 4.0)\nLiebre: tereso30 (CC BY 4.0) \xB7 Mono
-    ara\xF1a: Amado Demesa (CC BY-SA 2.0) \xB7 Cocodrilo: Cvmontuy (CC BY 4.0) \xB7
-    Pavo: Rbreidbrown (CC BY-SA 4.0)"
+  m_text: "Fotos reales de Wikimedia Commons (recortadas u oscurecidas) \xB7 Puma:
+    Juan Pablo Esparza (CC BY-SA 4.0)\nQuer\xE9taro: Drone Films (CC BY 3.0) \xB7
+    Guanajuato: KennyOMG (CC BY-SA 4.0) \xB7 Volcanes: Luisalvaz (CC BY-SA 4.0)\nOaxaca:
+    Gabriel Tob\xEDas Ayora Tobilla (dominio p\xFAblico) \xB7 Chich\xE9n Itz\xE1:
+    Adam Jones, Ph.D. (CC BY-SA 3.0)\nV\xEDbora: Juan Cruzado Cort\xE9s (CC BY-SA
+    4.0) \xB7 Alacr\xE1n: Tomas Castelazo (CC BY-SA 3.0) \xB7 Teporingo: ProtoplasmaKid
+    (CC BY-SA 4.0)\nLiebre: tereso30 (CC BY 4.0) \xB7 Mono ara\xF1a: Amado Demesa
+    (CC BY-SA 2.0) \xB7 Cocodrilo: Cvmontuy (CC BY 4.0) \xB7 Pavo: Rbreidbrown (CC
+    BY-SA 4.0)"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}

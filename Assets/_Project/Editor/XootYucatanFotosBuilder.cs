@@ -7,7 +7,7 @@ using UnityEngine;
 public static partial class XootBuilder
 {
     private const string AllCredits =
-        "Fotos reales de Wikimedia Commons (fondos recortados u oscurecidos)\n" +
+        "Fotos reales de Wikimedia Commons (recortadas u oscurecidas) · Puma: Juan Pablo Esparza (CC BY-SA 4.0)\n" +
         "Querétaro: Drone Films (CC BY 3.0) · Guanajuato: KennyOMG (CC BY-SA 4.0) · Volcanes: Luisalvaz (CC BY-SA 4.0)\n" +
         "Oaxaca: Gabriel Tobías Ayora Tobilla (dominio público) · Chichén Itzá: Adam Jones, Ph.D. (CC BY-SA 3.0)\n" +
         "Víbora: Juan Cruzado Cortés (CC BY-SA 4.0) · Alacrán: Tomas Castelazo (CC BY-SA 3.0) · Teporingo: ProtoplasmaKid (CC BY-SA 4.0)\n" +

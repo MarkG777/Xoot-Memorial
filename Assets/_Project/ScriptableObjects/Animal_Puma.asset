@@ -19,4 +19,4 @@ MonoBehaviour:
     y la cacer\xEDa lo afectan. Cuando se agazapa va a saltar: \xA1no te acerques,
     s\xE1ltalo!"
   picture: {fileID: 21300000, guid: 31ae6415fbfa1c046a3ac98e6a3cd567, type: 3}
-  photo: {fileID: 0}
+  photo: {fileID: 21300000, guid: e68f6308b947f2c4c970db7e89df0cc4, type: 3}

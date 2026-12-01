@@ -54,3 +54,11 @@ Licencias: https://creativecommons.org/licenses/by-sa/4.0/ y https://creativecom
 Las versiones modificadas de fotos CC BY-SA se comparten con la misma licencia. El fondo de arcos de noche (`fondo_arcos.png`) quedó en el proyecto pero ya no se muestra.
 
 El arte de Oaxaca y Yucatán, el cocodrilo y la música de los niveles 4 y 5 son propios (scripts en `Xoot_Memorial_seguimiento/herramientas`, asistidos con Claude Code).
+
+## Foto del puma (30/11/2026)
+
+| Archivo | Autoría | Original | Licencia | Cambios |
+|---|---|---|---|---|
+| `foto_puma.jpg` | Juan Pablo Esparza | https://commons.wikimedia.org/wiki/File:Puma_en_Bosque_de_Niebla,_Sierra_de_Manantlan.jpg | CC BY-SA 4.0 | Recortada y reducida |
+
+La foto se tomó en la Sierra de Manantlán, Jalisco. La versión modificada se comparte con la misma licencia.
