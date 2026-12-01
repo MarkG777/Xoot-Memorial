@@ -9,6 +9,8 @@ Proyecto Integrador de Creación de Videojuegos, UTEQ (IDGS 16, septiembre–dic
 - Cinco niveles de plataformas que suben: Querétaro, Guanajuato, Puebla, Oaxaca y Yucatán, y un encuentro final.
 - 3 vidas, puntaje, cofres con llaves, acertijos, jefes de leyenda y fauna local con su ficha informativa.
 - Caer al agua o fuera del mapa cuesta una vida al instante.
+- IA con AI Navigation (NavMesh): víboras, alacranes, monos y puma patrullan y persiguen; la Niebla del Olvido vuela y rodea las plataformas. Sus estadísticas están en ScriptableObjects (`Assets/_Project/ScriptableObjects/Enemigos`).
+- Optimización: Sprite Atlas (`Assets/_Project/Art/Atlas`) y agrupado de sprites.
 
 ## Controles
 | Acción | Tecla |
@@ -29,7 +31,7 @@ Las fotos reales y el audio de terceros, con sus autores y licencias, están en 
 Al abrir el proyecto por primera vez, Unity regenera la carpeta `Library/` y puede tardar varios minutos.
 
 ## Render y paquetes
-URP con Renderer 2D, Input System, Cinemachine, paquetes 2D y Unity UI (incluye TextMeshPro).
+URP con Renderer 2D, Input System, Cinemachine, AI Navigation, paquetes 2D y Unity UI (incluye TextMeshPro).
 Las versiones están fijadas en `Packages/manifest.json`.
 
 ## Estructura
