@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f32f0a58e5d2d9549b1ab985b4dc9b66, type: 3}
+  m_Name: Puma
+  m_EditorClassIdentifier: Assembly-CSharp::NavEnemyStats
+  displayName: Puma
+  flies: 0
+  patrolSpeed: 1.2
+  chaseSpeed: 2.3
+  detectRadius: 5
+  detectHeight: 1.2
+  leash: 2.1
+  restSeconds: 1.8
+  hopHeight: 0
+  hopSeconds: 0.6
+  pounceDistance: 2.4
+  pounceLength: 3
+  pounceHeight: 0.75
+  crouchSeconds: 0.8
+  leapSeconds: 0.65
