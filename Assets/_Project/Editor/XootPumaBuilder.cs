@@ -46,7 +46,7 @@ public static partial class XootBuilder
             Set(hunter, "leapSprite", S("puma_salto"));
             Set(hunter, "restSprite", S("puma_0"));
 
-            AddSpeciesLabel(puma, "Animal_Puma", 1.5f);
+            AddSpeciesLabel(puma, "Animal_Puma", 1.08f);
             SavePrefab(puma, "Puma");
         }
 
