@@ -48,10 +48,15 @@ public static partial class XootBuilder
             "«Esta estación... aquí empezamos el viaje, pero no la recuerdo así.»\n\nSube hasta la puerta. En 3 cofres hay llaves y pistas sobre tu amigo.\n\nA/D o flechas: moverte · Shift: correr · Espacio: saltar · E: abrir");
         TripLevel("Nivel2_Guanajuato", 2, "«Aquí nos perdimos juntos en los callejones.»", null);
         TripLevel("Nivel3_Puebla", 3, "«Aquí mi amigo dibujó los dos volcanes.»",
-            "«Desde estas azoteas miramos juntos los dos volcanes.»\n\nAquí viven los teporingos: no los pises. Las rocas brillan en el suelo antes de caer.");
+            "«Hace tiempo, desde estas azoteas, miramos juntos los dos volcanes.»\n\nAquí viven los teporingos: no los pises. Las rocas brillan en el suelo antes de caer.");
         TripLevel("Nivel4_Oaxaca", 4, "«Aquí pusimos juntos una ofrenda con flores.»", null);
         TripLevel("Nivel5_Yucatan", 5, "«Aquí nos tomamos nuestra última foto.»",
-            "«Vinimos juntos a conocer las pirámides. Aquí tiene que estar la última pista.»\n\nCuidado con el pantano: el cocodrilo asoma los ojos, mueve el agua y salta. Espera a que baje.");
+            "«Hace tiempo vinimos juntos a conocer las pirámides. Aquí tiene que estar la última pista.»\n\nCuidado con el pantano: el cocodrilo asoma los ojos, mueve el agua y salta. Espera a que baje.");
+
+        // La fotografía recupera sus colores; el recuerdo ya no promete ver el rostro
+        var last = AssetDatabase.LoadAssetAtPath<LevelData>(Data + "Nivel5_Yucatan.asset");
+        Set(last, "memoryText", last.MemoryText.Replace("Su rostro casi está completo.", "El recuerdo casi está completo."));
+        EditorUtility.SetDirty(last);
     }
 
     private static void TripLevel(string asset, int number, string travelText, string introText)
@@ -97,7 +102,10 @@ public static partial class XootBuilder
         panel.FindPropertyRelative("waitForPlayer").boolValue = wait;
     }
 
-    // La pista del boleto decía "algún día vamos juntos": ya fueron
+    // La pista del boleto cuenta una visita que ya pasó
+    private const string TicketClue = "En el cofre hay un boleto viejo, de cuando tú y tu amigo visitaron juntos Chichén Itzá. "
+        + "Detrás, alguien anotó: «Desde 1988 es de toda la humanidad. Nosotros la conocimos juntos».";
+
     private static void TripClue()
     {
         var scene = EditorSceneManager.OpenScene("Assets/_Project/Scenes/Nivel5_Yucatan.unity");
@@ -105,10 +113,9 @@ public static partial class XootBuilder
         {
             var so = new SerializedObject(chest);
             var clue = so.FindProperty("clueText");
-            if (clue == null || !clue.stringValue.Contains("Algún día vamos juntos")) continue;
+            if (clue == null || !clue.stringValue.Contains("Desde 1988")) continue;
 
-            clue.stringValue = clue.stringValue.Replace("Algún día vamos juntos", "¡Por fin vinimos juntos!");
-            clue.stringValue = clue.stringValue.Replace("¡Por fin vinimos juntos!».", "¡Por fin vinimos juntos!»");
+            clue.stringValue = TicketClue;
             so.ApplyModifiedPropertiesWithoutUndo();
         }
 

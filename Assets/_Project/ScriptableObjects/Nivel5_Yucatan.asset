@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
   levelName: Nivel 5
   regionName: "Yucat\xE1n"
-  introText: "\xABVinimos juntos a conocer las pir\xE1mides. Aqu\xED tiene que estar
-    la \xFAltima pista.\xBB\n\nCuidado con el pantano: el cocodrilo asoma los ojos,
-    mueve el agua y salta. Espera a que baje."
+  introText: "\xABHace tiempo vinimos juntos a conocer las pir\xE1mides. Aqu\xED
+    tiene que estar la \xFAltima pista.\xBB\n\nCuidado con el pantano: el cocodrilo
+    asoma los ojos, mueve el agua y salta. Espera a que baje."
   requiredKeys: 3
   travelPhoto: {fileID: 21300000, guid: 640f3d1536ff4944da3d9a426a78fe1a, type: 3}
   travelText: "\xABAqu\xED nos tomamos nuestra \xFAltima foto.\xBB"
@@ -25,8 +25,8 @@ MonoBehaviour:
   memoryFragmentText: "Entre ra\xEDces y piedras blancas, dos personas miran una
     pir\xE1mide..."
   memoryText: "Es el \xFAltimo recuerdo: tu amigo te pide que guardes la fotograf\xEDa.
-    \xABSi un d\xEDa alguien nos olvida, t\xFA cu\xE9ntalo\xBB. Su rostro casi est\xE1
-    completo.\n\nSolo falta quien se llev\xF3 lo dem\xE1s."
+    \xABSi un d\xEDa alguien nos olvida, t\xFA cu\xE9ntalo\xBB. El recuerdo casi
+    est\xE1 completo.\n\nSolo falta quien se llev\xF3 lo dem\xE1s."
   completedText: 'La Xtabay descansa y ya tienes cinco recuerdos.
 
 

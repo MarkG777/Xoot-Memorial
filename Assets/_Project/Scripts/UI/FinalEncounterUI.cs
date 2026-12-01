@@ -122,13 +122,13 @@ public class FinalEncounterUI : MonoBehaviour
         if (trueEnding)
         {
             titleText.text = "Final verdadero";
-            bodyText.text = "Al escuchar la historia completa, la niebla se abre. El Ente recuerda y suelta lo que se había llevado.\n\nEn la fotografía el rostro de tu amigo vuelve a verse con claridad.\n\n«Ya te recuerdo.»";
+            bodyText.text = "Al escuchar la historia completa, la niebla se abre. El Ente recuerda y suelta lo que se había llevado.\n\nLa fotografía recupera sus colores.\n\n«Ya te recuerdo.»";
         }
         else
         {
             titleText.text = "Final incompleto";
             bodyText.text = "La niebla se detiene, pero no se va. Faltan recuerdos: restauraste " + restored + " de " + levelScenes.Length +
-                ".\n\nEn la fotografía el rostro de tu amigo sigue borroso. Recorre los lugares que faltan y vuelve.";
+                ".\n\nLa fotografía todavía no recupera sus colores. Recorre los lugares que faltan y vuelve.";
         }
     }
 }
