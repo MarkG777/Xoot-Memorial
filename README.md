@@ -5,6 +5,22 @@ Proyecto Integrador de Creación de Videojuegos, UTEQ (IDGS 16, septiembre–dic
 
 **Equipo:** Marco Antonio Gómez Olvera · Sandra Zoé Cabrera Velázquez · Monserrat Olguin Saucedo
 
+## Contenido de la beta
+- Cinco niveles de plataformas que suben: Querétaro, Guanajuato, Puebla, Oaxaca y Yucatán, y un encuentro final.
+- 3 vidas, puntaje, cofres con llaves, acertijos, jefes de leyenda y fauna local con su ficha informativa.
+- Caer al agua o fuera del mapa cuesta una vida al instante.
+
+## Controles
+| Acción | Tecla |
+|---|---|
+| Moverse | A / D o flechas |
+| Saltar | Espacio |
+| Correr | Shift |
+| Interactuar | E |
+| Pausa | Esc |
+
+Las fotos reales y el audio de terceros, con sus autores y licencias, están en [`Assets/_Project/LICENCIAS.md`](Assets/_Project/LICENCIAS.md).
+
 ## Requisitos para abrir el proyecto
 - **Unity 6.5, versión exacta `6000.5.11f1`** (instalar desde Unity Hub; licencia Personal).
 - Git instalado (el paquete `MCP for Unity` se descarga desde GitHub).
